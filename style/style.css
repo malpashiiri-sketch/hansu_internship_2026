@@ -76,3 +76,12 @@ li {
     font-weight: bold;
     font-family: 'Courier New', Courier, monospace;
 }
+
+alpashiiribashir{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    color: rgb(0, 255, 0);
+    font-weight: bold;
+    font-family: 'Courier New', Courier, monospace;
+}
